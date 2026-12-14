@@ -133,11 +133,26 @@
     "enableWeakerNetworkIsolation": true,
     "network": {
       "allowLocalBinding": true,
-      "allowedDomains": ["api.github.com", "registry.npmjs.org", "kenobi.echobase.network", "maul.echobase.network", "vader.echobase.network"]
+      "allowedDomains": [
+        "api.github.com",
+        "registry.npmjs.org",
+        "kenobi.echobase.network",
+        "maul.echobase.network",
+        "vader.echobase.network",
+        "home.echobase.network"
+      ]
     },
     "filesystem": {
-      "denyRead": ["~/.ssh", "~/.aws", "~/.azure", "~/.gnupg"],
-      "allowWrite": ["~/.kube/cache", "~/.cache/gh"]
+      "denyRead": [
+        "~/.ssh",
+        "~/.aws",
+        "~/.azure",
+        "~/.gnupg"
+      ],
+      "allowWrite": [
+        "~/.kube/cache",
+        "~/.cache/gh"
+      ]
     }
   },
   "effortLevel": "high",
